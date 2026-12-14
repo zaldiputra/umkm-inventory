@@ -5,7 +5,6 @@ Proyek ini berisi implementasi aplikasi web manajemen persediaan barang untuk UM
 ## Struktur Folder
 - `be/` — Backend REST API menggunakan **Laravel 13**, **Laravel Sanctum**, dan **MySQL** (`db_persediaan_umkm`).
 - `fe/` — Frontend Single Page Application menggunakan **React 18**, **TypeScript**, **Vite**, **Tailwind CSS**, dan **Recharts**.
-- `Laporan_Tugas_Akhir_UMKM_UNESA.docx` — Laporan lengkap format Pedoman Tugas Akhir D-4 Manajemen Informatika UNESA.
 
 ## Cara Menjalankan
 1. **Database:** Nyalakan MySQL (Laragon) dan buat database `db_persediaan_umkm`.
