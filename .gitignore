@@ -1,0 +1,21 @@
+# Laravel Backend
+be/vendor/
+be/.env
+be/.env.backup
+be/node_modules/
+be/public/hot
+be/public/storage
+be/storage/*.key
+be/database/*.sqlite
+
+# React Frontend
+fe/node_modules/
+fe/dist/
+fe/.env
+fe/.env.local
+
+# OS / Editor / Dokumen Laporan
+.DS_Store
+Thumbs.db
+*.tmp
+*.docx
